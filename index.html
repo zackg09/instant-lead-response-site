@@ -153,27 +153,28 @@
         <p>Send a few details and I’ll reply with next steps.</p>
       </div>
       <div class="contact-card">
-        <form class="contact-form" action="mailto:zackbotalerts@gmail.com" method="post" enctype="text/plain">
+        <form class="contact-form" action="https://formspree.io/f/xzdkdzgy" method="POST">
           <label>
             Name
-            <input type="text" name="Name" placeholder="Your name" required>
+            <input type="text" name="name" placeholder="Your name" required>
           </label>
           <label>
             Business
-            <input type="text" name="Business" placeholder="Company name" required>
+            <input type="text" name="business" placeholder="Company name" required>
           </label>
           <label>
             Email
-            <input type="email" name="Email" placeholder="you@company.com" required>
+            <input type="email" name="email" placeholder="you@company.com" required>
           </label>
           <label>
             Website
-            <input type="url" name="Website" placeholder="https://yourbusiness.com">
+            <input type="url" name="website" placeholder="https://yourbusiness.com">
           </label>
           <label class="full">
             What happens when a new lead comes in today?
-            <textarea name="Lead flow" rows="5" placeholder="Tell me how inquiries are handled right now."></textarea>
+            <textarea name="lead_flow" rows="5" placeholder="Tell me how inquiries are handled right now."></textarea>
           </label>
+          <input type="hidden" name="_subject" value="New lead flow audit request">
           <button class="button button-primary" type="submit">Request audit</button>
         </form>
         <div class="panel contact-side">
